@@ -1,0 +1,15 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@hover",
+      "description": "Generates an accessible `:hover` rule guarded by `(hover: hover) and (pointer: fine)` and a matching `:focus-visible` rule. Provided by postcss-plugin-hover.",
+      "references": [
+        {
+          "name": "postcss-plugin-hover documentation",
+          "url": "https://github.com/MerlinDotStudio/postcss-plugin-hover#readme"
+        }
+      ]
+    }
+  ]
+}
